@@ -1,0 +1,7 @@
+backend/__pycache__/
+backend/uploads/
+frontend/node_modules/
+
+*.pyc
+screenshots/
+Videos/
